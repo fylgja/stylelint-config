@@ -33,7 +33,7 @@
     "test": "stylelint _tests_"
   },
   "dependencies": {
-    "stylelint-config-standard-scss": "^17.0.0",
+    "stylelint-config-standard-scss": "^18.0.0",
     "stylelint-scss": "^7.0.0"
   },
   "devDependencies": {
